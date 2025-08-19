@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Last Result</h2>
+{% if result %}
+  <p>Date: {{ result.date.strftime('%Y-%m-%d %H:%M') }}</p>
+  <p>Score: {{ result.score }}</p>
+{% else %}
+  <p>No quiz attempts yet.</p>
+{% endif %}
+{% endblock %}
